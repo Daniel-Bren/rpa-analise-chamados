@@ -1,0 +1,13 @@
+{
+    "numero_chamado": "CH-0001",
+    "sistema": "MXM",
+    "colaborador": {
+        "nome": "João Silva",
+        "matricula": "12345",
+        "login_rede": "joao.silva"
+    },
+    "unidade": "Fortaleza",
+    "empresa": "Sesc",
+    "perfil_acesso": "Operador",
+    "gestor_responsavel": "Maria Santos"
+}

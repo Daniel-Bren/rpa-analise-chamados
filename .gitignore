@@ -1,0 +1,25 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Banco de dados
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Logs
+logs/
+
+# Credenciais
+.env
+.env.*
+
+# Testes
+.pytest_cache/
