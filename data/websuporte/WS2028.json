@@ -1,0 +1,24 @@
+{
+    "websuporte": "2027",
+    "sistema": "ERP",
+    "tipo_solicitacao": "CRIACAO_USUARIO",
+
+    "colaborador": {
+        "nome": "lynete escavo",
+        "email": "lyneteescavo@ce.contoso.br",
+        "matricula": "002826",
+        "login_rede": "lynetescavo"
+    },
+
+    "gestor": {
+        "nome": "REX VAN DER KAMP"
+    },
+
+    "dados_especificos": {
+        "licenca": "FULL",
+        "empresa": "SEC",
+        "unidade": "Sec Fortaleza",
+        "perfil": "ANALISTA",
+        "usuario_espelho": "tomescavo"
+    }
+}

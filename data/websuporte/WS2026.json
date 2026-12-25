@@ -1,0 +1,24 @@
+{
+    "websuporte": "2027",
+    "sistema": "ERP",
+    "tipo_solicitacao": "CRIACAO_USUARIO",
+
+    "colaborador": {
+        "nome": "mike delfino",
+        "email": "mikedelfino@ce.contoso.br",
+        "matricula": "001235",
+        "login_rede": "mikedelfino"
+    },
+
+    "gestor": {
+        "nome": "CARLOS SOLIS"
+    },
+
+    "dados_especificos": {
+        "licenca": "FULL",
+        "empresa": "SEC",
+        "unidade": "Sec Fortaleza",
+        "perfil": "ANALISTA",
+        "usuario_espelho": ""
+    }
+}

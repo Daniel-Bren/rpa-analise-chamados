@@ -1,9 +1,9 @@
-from leitor_chamados import leitor_chamados
+from interacao_chamado import leitor_chamados
 import json
 
 def main():
     try:
-        chamados = leitor_chamados("../data/websuporte/CH-001.json")
+        chamados = leitor_chamados("../data/websuporte/WS2027.json")
         print("Chamado lido com sucesso!")
         print(chamados)
 

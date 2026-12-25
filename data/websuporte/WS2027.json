@@ -1,0 +1,24 @@
+{
+    "websuporte": "2027",
+    "sistema": "ERP",
+    "tipo_solicitacao": "CRIACAO_USUARIO",
+
+    "colaborador": {
+        "nome": "tom escavo",
+        "email": "tomescavo@ce.contoso.br",
+        "matricula": "003415",
+        "login_rede": "tomescavo"
+    },
+
+    "gestor": {
+        "nome": "GABRIELLE SOLIS"
+    },
+
+    "dados_especificos": {
+        "licenca": "FULL",
+        "empresa": "SEC",
+        "unidade": "Sec Fortaleza",
+        "perfil": "ANALISTA",
+        "usuario_espelho": "ANDREW VAN DER KAMP"
+    }
+}
