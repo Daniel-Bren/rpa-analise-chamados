@@ -3,7 +3,7 @@ import json
 
 identificador = "ws2027"
 
-def leitor_chamados(caminho_arquivo):
+def leitor_chamados(caminho_arquivo): #abrir e carregar diretamente do diretorio de teste
     caminho = Path(caminho_arquivo)
 
     try:
@@ -21,13 +21,11 @@ def leitor_chamados(caminho_arquivo):
     except OSError:
         raise
 
-def consultar_chamado(identificador):
+def consultar_chamado(identificador): #consultar dados do chamado principalmente capturar o numero do websuporte
 
     caminho = f"../data/websuporte/{identificador}.json"
 
-    chamados= leitor_chamados(caminho)
-
-    print(identificador)
+    chamados = leitor_chamados(caminho)
 
     return chamados
 
@@ -46,7 +44,7 @@ def interpretar_respostas(chamado):
         "empresa": dados_especificos["empresa"],
         "unidade": dados_especificos["unidade"],
         "perfil": dados_especificos["perfil"],
-        "usuario_espelho": dados_especificos.get("usuario_espelho")
+        "usuario_espelho": dados_especificos.get("usuario_espelho","")
     }
 
     return informacoes
@@ -57,5 +55,3 @@ def interpretar_respostas(chamado):
 
 chamado = consultar_chamado("WS2027")
 informacoes = interpretar_respostas(chamado)
-
-print(informacoes)
