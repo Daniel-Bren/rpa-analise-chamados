@@ -24,7 +24,9 @@ cursor.execute("DELETE FROM colaboradores")
 dados = [
     ("001235", "mike delfino", "mikedelfino@ce.contoso.br", "mikedelfino", "CARLOS SOLIS"),
     ("003415", "tom escavo", "tomescavo@ce.contoso.br", "tomescavo", "GABRIELLE SOLIS"),
-    ("002826", "lynete escavo", "lyneteescavo@ce.contoso.br", "lynetescavo", "REX VAN DER KAMP")
+    ("002826", "lynete escavo", "lyneteescavo@ce.contoso.br", "lynetescavo", "REX VAN DER KAMP"),
+    ("009999", "michael scott", "michael@ce.contoso.br", "michaelscott", "DAVID WALLACE"),
+    ("009999", "DWIGHT SCHURTE", "dwight@ce.contoso.br", "dwightschrute", "MICHAEL SCOTT")
 ]
 
 cursor.executemany("""

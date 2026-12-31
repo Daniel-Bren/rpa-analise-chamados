@@ -56,9 +56,6 @@ def interpretar_respostas(chamado):
 # def atualizar_status():
 
 chamado = consultar_chamado("WS2027")
-informacoes = {
-    "matricula": "003415",
-    "licenca": "FULL"
-}
+informacoes = interpretar_respostas(chamado)
 
-print(validar_dados(informacoes))
+print(informacoes)

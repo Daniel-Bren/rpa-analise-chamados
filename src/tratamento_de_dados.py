@@ -12,7 +12,6 @@ def conectar_rh():
 conexao = conectar_rh()
 
 def consultar_colaborador(matricula):
-    conexao = conectar_rh()
     cursor = conexao.cursor()
 
     cursor.execute("""
@@ -22,11 +21,35 @@ def consultar_colaborador(matricula):
     """, (matricula,))
 
     resultado = cursor.fetchall()
-
     conexao.close()
 
-    return resultado
+    if len(resultado) == 0:
+        return {
+            "status": "NAO_ENCONTRADO",
+            "dados": None
+        }
 
-colaborador = consultar_colaborador("001235")
+    elif len(resultado) == 1:
+        return {
+            "status": "ENCONTRADO",
+            "dados": {
+                "id": resultado[0][0],
+                "matricula": resultado[0][1],
+                "nome": resultado[0][2],
+                "email": resultado[0][3],
+                "login_rede": resultado[0][4],
+                "gestor": resultado[0][5]
+            }
+        }
 
-print(colaborador)
+    else:
+        return {
+            "status": "DUPLICADO",
+            "dados": None
+        }
+
+def consolidar_dados(informacoes):
+    dados_colaborador = informacoes["matricula", "nome", "email", "login_rede", "gestor"]
+    dados_chamado = consultar_colaborador["licenca", "empresa", "unidade", "perfil", "usuario_espelho"]
+
+    return dados_colaborador, dados_chamado
