@@ -51,16 +51,14 @@ def interpretar_respostas(chamado):
 
     return informacoes
 
-    print(dados_especificos["licenca"])
-    print(dados_especificos["empresa"])
-
-    return dados_especificos
-
 # def registrar_historico():
 
 # def atualizar_status():
 
 chamado = consultar_chamado("WS2027")
-informacoes = interpretar_respostas(chamado)
+informacoes = {
+    "matricula": "003415",
+    "licenca": "FULL"
+}
 
-print(informacoes)
+print(validar_dados(informacoes))
